@@ -169,7 +169,6 @@ Este material foi pensado para promover o diálogo e a construção coletiva do 
 
 **Prof. Dr. Eduardo Moura**
 - Email: dumoura@gmail.com
-- WhatsApp: (11) 98361-2954
 - Horário de atendimento: Terças e quintas, 14h-16h
 
 ---
